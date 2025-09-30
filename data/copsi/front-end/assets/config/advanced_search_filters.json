@@ -1,0 +1,2474 @@
+{
+  "missions": {
+    "Sentinel-1": {
+      "visibleSelectors": [
+        "Instrument",
+        "Operational Mode",
+        "Beam",
+        "Level"
+      ],
+      "filterableSelectors": [
+        "Product Type"
+      ],
+      "filters": [
+        {
+          "Product Type": "AI_RAW__0_",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "AIS",
+          "Operational Mode": "N/D"
+        },
+        {
+          "Product Type": "AISAUX",
+          "Level": "AUX",
+          "Beam": "N/D",
+          "Instrument": "AIS",
+          "Operational Mode": "N/D"
+        },
+        {
+          "Product Type": "EW_ETA__AX",
+          "Level": "ETA",
+          "Beam": "N/D",
+          "Instrument": "ETAD",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_GRDM_1A",
+          "Level": "L1 GRD",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_GRDM_1S",
+          "Level": "L1 GRD",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_OCN__2A",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_OCN__2S",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_RAW__0A",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_RAW__0C",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_RAW__0N",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_SLC__1A",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_SLC__1S",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "GP_RAW__0_",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "GPS",
+          "Operational Mode": "N/D"
+        },
+        {
+          "Product Type": "HK_RAW__0_",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "HKTM",
+          "Operational Mode": "N/D"
+        },
+        {
+          "Product Type": "IW_ETA__AX",
+          "Level": "ETA",
+          "Beam": "N/D",
+          "Instrument": "ETAD",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_GRDH_1A",
+          "Level": "L1 GRD",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_GRDH_1S",
+          "Level": "L1 GRD",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_OCN__2A",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_OCN__2S",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_RAW__0A",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_RAW__0C",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_RAW__0N",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_SLC__1A",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_SLC__1S",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "RF_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "RF"
+        },
+        {
+          "Product Type": "S1_ETA__AX",
+          "Level": "ETA",
+          "Beam": "S1",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_GRDH_1A",
+          "Level": "L1 GRD",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_GRDH_1S",
+          "Level": "L1 GRD",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_OCN__2A",
+          "Level": "L2 OCN",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_OCN__2S",
+          "Level": "L2 OCN",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_RAW__0A",
+          "Level": "L0 RAW",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_RAW__0C",
+          "Level": "L0 RAW",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_RAW__0N",
+          "Level": "L0 RAW",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_SLC__1A",
+          "Level": "L1 SLC",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_SLC__1S",
+          "Level": "L1 SLC",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_ETA__AX",
+          "Level": "ETA",
+          "Beam": "S2",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_GRDH_1A",
+          "Level": "L1 GRD",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_GRDH_1S",
+          "Level": "L1 GRD",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_OCN__2A",
+          "Level": "L2 OCN",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_OCN__2S",
+          "Level": "L2 OCN",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_RAW__0A",
+          "Level": "L0 RAW",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_RAW__0C",
+          "Level": "L0 RAW",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_RAW__0N",
+          "Level": "L0 RAW",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_SLC__1A",
+          "Level": "L1 SLC",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_SLC__1S",
+          "Level": "L1 SLC",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_ETA__AX",
+          "Level": "ETA",
+          "Beam": "S3",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_GRDH_1A",
+          "Level": "L1 GRD",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_GRDH_1S",
+          "Level": "L1 GRD",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_OCN__2A",
+          "Level": "L2 OCN",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_OCN__2S",
+          "Level": "L2 OCN",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_RAW__0A",
+          "Level": "L0 RAW",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_RAW__0C",
+          "Level": "L0 RAW",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_RAW__0N",
+          "Level": "L0 RAW",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_SLC__1A",
+          "Level": "L1 SLC",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_SLC__1S",
+          "Level": "L1 SLC",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_ETA__AX",
+          "Level": "ETA",
+          "Beam": "S4",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_GRDH_1A",
+          "Level": "L1 GRD",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_GRDH_1S",
+          "Level": "L1 GRD",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_OCN__2A",
+          "Level": "L2 OCN",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_OCN__2S",
+          "Level": "L2 OCN",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_RAW__0A",
+          "Level": "L0 RAW",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_RAW__0C",
+          "Level": "L0 RAW",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_RAW__0N",
+          "Level": "L0 RAW",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_SLC__1A",
+          "Level": "L1 SLC",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_SLC__1S",
+          "Level": "L1 SLC",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_ETA__AX",
+          "Level": "ETA",
+          "Beam": "S5",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_GRDH_1A",
+          "Level": "L1 GRD",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_GRDH_1S",
+          "Level": "L1 GRD",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_OCN__2A",
+          "Level": "L2 OCN",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_OCN__2S",
+          "Level": "L2 OCN",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_RAW__0A",
+          "Level": "L0 RAW",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_RAW__0C",
+          "Level": "L0 RAW",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_RAW__0N",
+          "Level": "L0 RAW",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_SLC__1A",
+          "Level": "L1 SLC",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_SLC__1S",
+          "Level": "L1 SLC",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_ETA__AX",
+          "Level": "ETA",
+          "Beam": "S6",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_GRDH_1A",
+          "Level": "L1 GRD",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_GRDH_1S",
+          "Level": "L1 GRD",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_OCN__2A",
+          "Level": "L2 OCN",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_OCN__2S",
+          "Level": "L2 OCN",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_RAW__0A",
+          "Level": "L0 RAW",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_RAW__0C",
+          "Level": "L0 RAW",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_RAW__0N",
+          "Level": "L0 RAW",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_SLC__1A",
+          "Level": "L1 SLC",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_SLC__1S",
+          "Level": "L1 SLC",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "WV_RAW__0A",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_RAW__0C",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_RAW__0N",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_SLC__1A",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_SLC__1S",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_OCN_2S",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_OCN_2A",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+
+
+        {
+          "Product Type": "AI_RAW__0__PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "AIS",
+          "Operational Mode": "N/D"
+        },
+        {
+          "Product Type": "AISAUX_PRIVATE",
+          "Level": "AUX",
+          "Beam": "N/D",
+          "Instrument": "AIS",
+          "Operational Mode": "N/D"
+        },
+        {
+          "Product Type": "EW_ETA__AX_PRIVATE",
+          "Level": "ETA",
+          "Beam": "N/D",
+          "Instrument": "ETAD",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_GRDM_1A_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_GRDM_1S_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_OCN__2A_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_OCN__2S_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_RAW__0A_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_RAW__0C_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_RAW__0N_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_SLC__1A_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "EW_SLC__1S_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EW"
+        },
+        {
+          "Product Type": "GP_RAW__0__PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "GPS",
+          "Operational Mode": "N/D"
+        },
+        {
+          "Product Type": "HK_RAW__0__PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "HKTM",
+          "Operational Mode": "N/D"
+        },
+        {
+          "Product Type": "IW_ETA__AX_PRIVATE",
+          "Level": "ETA",
+          "Beam": "N/D",
+          "Instrument": "ETAD",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_GRDH_1A_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_GRDH_1S_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_OCN__2A_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_OCN__2S_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_RAW__0A_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_RAW__0C_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_RAW__0N_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_SLC__1A_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "IW_SLC__1S_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "IW"
+        },
+        {
+          "Product Type": "RF_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "RF"
+        },
+        {
+          "Product Type": "S1_ETA__AX_PRIVATE",
+          "Level": "ETA",
+          "Beam": "S1",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_GRDH_1A_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_GRDH_1S_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_OCN__2A_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_OCN__2S_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_RAW__0A_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_RAW__0C_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_RAW__0N_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_SLC__1A_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S1_SLC__1S_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_ETA__AX_PRIVATE",
+          "Level": "ETA",
+          "Beam": "S2",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_GRDH_1A_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_GRDH_1S_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_OCN__2A_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_OCN__2S_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_RAW__0A_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_RAW__0C_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_RAW__0N_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_SLC__1A_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S2_SLC__1S_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_ETA__AX_PRIVATE",
+          "Level": "ETA",
+          "Beam": "S3",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_GRDH_1A_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_GRDH_1S_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_OCN__2A_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_OCN__2S_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_RAW__0A_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_RAW__0C_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_RAW__0N_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_SLC__1A_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S3_SLC__1S_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_ETA__AX_PRIVATE",
+          "Level": "ETA",
+          "Beam": "S4",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_GRDH_1A_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_GRDH_1S_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_OCN__2A_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_OCN__2S_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_RAW__0A_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_RAW__0C_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_RAW__0N_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_SLC__1A_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S4_SLC__1S_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_ETA__AX_PRIVATE",
+          "Level": "ETA",
+          "Beam": "S5",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_GRDH_1A_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_GRDH_1S_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_OCN__2A_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_OCN__2S_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_RAW__0A_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_RAW__0C_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_RAW__0N_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_SLC__1A_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S5_SLC__1S_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_ETA__AX_PRIVATE",
+          "Level": "ETA",
+          "Beam": "S6",
+          "Instrument": "ETAD",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_GRDH_1A_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_GRDH_1S_PRIVATE",
+          "Level": "L1 GRD",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_OCN__2A_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_OCN__2S_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_RAW__0A_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_RAW__0C_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_RAW__0N_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_SLC__1A_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "S6_SLC__1S_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "S6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "SM"
+        },
+        {
+          "Product Type": "WV_RAW__0A_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_RAW__0C_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_RAW__0N_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_SLC__1A_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_SLC__1S_PRIVATE",
+          "Level": "L1 SLC",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_OCN_2S_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+        {
+          "Product Type": "WV_OCN_2A_PRIVATE",
+          "Level": "L2 OCN",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "WV"
+        },
+
+
+        {
+          "Product Type": "Z1_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "Z1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z2_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "Z2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z3_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "Z3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z4_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "Z4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z5_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "Z5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z6_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "Z6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "ZE_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZE"
+        },
+        {
+          "Product Type": "ZI_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZI"
+        },
+        {
+          "Product Type": "ZW_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZW"
+        },
+        {
+          "Product Type": "EN_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EN"
+        },
+        {
+          "Product Type": "N1_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N2_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N3_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N4_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N5_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N6_RAW__0S",
+          "Level": "L0 RAW",
+          "Beam": "N6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "Z1_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "Z1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z2_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "Z2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z3_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "Z3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z4_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "Z4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z5_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "Z5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "Z6_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "Z6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZS"
+        },
+        {
+          "Product Type": "ZE_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZE"
+        },
+        {
+          "Product Type": "ZI_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZI"
+        },
+        {
+          "Product Type": "ZW_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "ZW"
+        },
+        {
+          "Product Type": "EN_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N/D",
+          "Instrument": "C-SAR",
+          "Operational Mode": "EN"
+        },
+        {
+          "Product Type": "N1_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N1",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N2_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N2",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N3_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N3",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N4_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N4",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N5_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N5",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        },
+        {
+          "Product Type": "N6_RAW__0S_PRIVATE",
+          "Level": "L0 RAW",
+          "Beam": "N6",
+          "Instrument": "C-SAR",
+          "Operational Mode": "AN"
+        }
+      ]
+    },
+    "Sentinel-2": {
+      "visibleSelectors": [
+        "Instrument",
+        "Processing Level"
+      ],
+      "filterableSelectors": [
+        "Product Type"
+      ],
+      "filters": [
+        {
+          "Product Type": "AUX_SADATA",
+          "Instrument": "SAD",
+          "Processing Level": "AUX"
+        },
+        {
+          "Product Type": "S2MSI0",
+          "Instrument": "MSI EUP",
+          "Processing Level": "L0"
+        },
+        {
+          "Product Type": "MSI_L0__DS",
+          "Instrument": "MSI",
+          "Processing Level": "L0"
+        },
+        {
+          "Product Type": "MSI_L0__DS_PRIVATE1",
+          "Instrument": "MSI",
+          "Processing Level": "L0"
+        },
+        {
+          "Product Type": "MSI_L0__GR",
+          "Instrument": "MSI",
+          "Processing Level": "L0"
+        },
+        {
+          "Product Type": "MSI_L0__GR_PRIVATE1",
+          "Instrument": "MSI",
+          "Processing Level": "L0"
+        },
+        {
+          "Product Type": "S2MSI1A",
+          "Instrument": "MSI EUP",
+          "Processing Level": "L1A"
+        },
+        {
+          "Product Type": "MSI_L1A_DS",
+          "Instrument": "MSI",
+          "Processing Level": "L1A"
+        },
+        {
+          "Product Type": "MSI_L1A_DS_PRIVATE1",
+          "Instrument": "MSI",
+          "Processing Level": "L1A"
+        },
+        {
+          "Product Type": "MSI_L1A_GR",
+          "Instrument": "MSI",
+          "Processing Level": "L1A"
+        },
+        {
+          "Product Type": "MSI_L1A_GR_PRIVATE1",
+          "Instrument": "MSI",
+          "Processing Level": "L1A"
+        },
+        {
+          "Product Type": "S2MSI1B",
+          "Instrument": "MSI EUP",
+          "Processing Level": "L1B"
+        },
+        {
+          "Product Type": "MSI_L1B_DS",
+          "Instrument": "MSI",
+          "Processing Level": "L1B"
+        },
+        {
+          "Product Type": "MSI_L1B_DS_PRIVATE1",
+          "Instrument": "MSI",
+          "Processing Level": "L1B"
+        },
+        {
+          "Product Type": "MSI_L1B_GR",
+          "Instrument": "MSI",
+          "Processing Level": "L1B"
+        },
+        {
+          "Product Type": "MSI_L1B_GR_PRIVATE1",
+          "Instrument": "MSI",
+          "Processing Level": "L1B"
+        },
+        {
+          "Product Type": "S2MSI1C",
+          "Instrument": "MSI EUP",
+          "Processing Level": "L1C"
+        },
+        {
+          "Product Type": "MSI_L1C_DS",
+          "Instrument": "MSI",
+          "Processing Level": "L1C"
+        },
+        {
+          "Product Type": "MSI_L1C_TC",
+          "Instrument": "MSI",
+          "Processing Level": "L1C"
+        },
+        {
+          "Product Type": "MSI_L1C_TL",
+          "Instrument": "MSI",
+          "Processing Level": "L1C"
+        },
+        {
+          "Product Type": "S2MSI1C_PRIVATE1",
+          "Instrument": "MSI EUP",
+          "Processing Level": "L1C"
+        },
+        {
+          "Product Type": "S2MSI2A",
+          "Instrument": "MSI EUP",
+          "Processing Level": "L2A"
+        },
+        {
+          "Product Type": "MSI_L2A_DS",
+          "Instrument": "MSI",
+          "Processing Level": "L2A"
+        },
+        {
+          "Product Type": "MSI_L2A_TC",
+          "Instrument": "MSI",
+          "Processing Level": "L2A"
+        },
+        {
+          "Product Type": "MSI_L2A_TL",
+          "Instrument": "MSI",
+          "Processing Level": "L2A"
+        },
+        {
+          "Product Type": "S2MSI2A_PRIVATE1",
+          "Instrument": "MSI EUP",
+          "Processing Level": "L2A"
+        },
+        {
+          "Product Type": "PRD_HKTM__",
+          "Instrument": "HKTM",
+          "Processing Level": "L0"
+        }
+      ]
+    },
+    "Sentinel-3": {
+      "visibleSelectors": [
+        "Processing Level",
+        "Instrument"
+      ],
+      "filterableSelectors": [
+        "Product Type"
+      ],
+      "filters": [
+        {
+          "Product Type": "DO_0_DOP___",
+          "Processing Level": "L0",
+          "Instrument": "DORIS"
+        },
+        {
+          "Product Type": "DO_0_NAV___",
+          "Processing Level": "L0",
+          "Instrument": "DORIS"
+        },
+        {
+          "Product Type": "GN_0_GNS___",
+          "Processing Level": "L0",
+          "Instrument": "GNSS"
+        },
+        {
+          "Product Type": "MW_0_MWR___",
+          "Processing Level": "L0",
+          "Instrument": "MWR"
+        },
+        {
+          "Product Type": "MW_1_CAL___",
+          "Processing Level": "L1",
+          "Instrument": "MWR"
+        },
+        {
+          "Product Type": "MW_1_MWR___",
+          "Processing Level": "L1",
+          "Instrument": "MWR"
+        },
+        {
+          "Product Type": "OL_0_CR0___",
+          "Processing Level": "L0",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_0_CR1___",
+          "Processing Level": "L0",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_0_EFR___",
+          "Processing Level": "L0",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_1_EFR___",
+          "Processing Level": "L1",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_1_ERR___",
+          "Processing Level": "L1",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_1_SPC___",
+          "Processing Level": "L1",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_1_RAC___",
+          "Processing Level": "L1",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_2_LFR___",
+          "Processing Level": "L2",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_2_LRR___",
+          "Processing Level": "L2",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_2_WFR___",
+          "Processing Level": "L2",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "OL_2_WRR___",
+          "Processing Level": "L2",
+          "Instrument": "OLCI"
+        },
+        {
+          "Product Type": "SL_0_SLT___",
+          "Processing Level": "L0",
+          "Instrument": "SLSTR"
+        },
+        {
+          "Product Type": "SL_1_RBT___",
+          "Processing Level": "L1",
+          "Instrument": "SLSTR"
+        },
+        {
+          "Product Type": "SL_2_FRP___",
+          "Processing Level": "L1",
+          "Instrument": "SLSTR"
+        },
+        {
+          "Product Type": "SL_2_LST___",
+          "Processing Level": "L2",
+          "Instrument": "SLSTR"
+        },
+        {
+          "Product Type": "SL_2_WST___",
+          "Processing Level": "L2",
+          "Instrument": "SLSTR"
+        },
+        {
+          "Product Type": "SL_2_AOD___",
+          "Processing Level": "L2",
+          "Instrument": "SLSTR"
+        },
+        {
+          "Product Type": "SR_0_CAL___",
+          "Processing Level": "L0",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_0_SRA___",
+          "Processing Level": "L0",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_1_CAL___",
+          "Processing Level": "L1",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_1_LAN_RD",
+          "Processing Level": "L1",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_1_SRA_A_",
+          "Processing Level": "L1",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_1_SRA",
+          "Processing Level": "L1",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_2_LAN_HY",
+          "Processing Level": "L2",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_2_LAN_LI",
+          "Processing Level": "L2",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_2_LAN",
+          "Processing Level": "L2",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_2_WAT___",
+          "Processing Level": "L2",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SR_2_LAN_SI",
+          "Processing Level": "L2",
+          "Instrument": "SRAL"
+        },
+        {
+          "Product Type": "SY_1_MISR__",
+          "Processing Level": "L1",
+          "Instrument": "Synergy"
+        },
+        {
+          "Product Type": "SY_2_AOD___",
+          "Processing Level": "L2",
+          "Instrument": "Synergy"
+        },
+        {
+          "Product Type": "SY_2_SYN___",
+          "Processing Level": "L2",
+          "Instrument": "Synergy"
+        },
+        {
+          "Product Type": "SY_2_V10___",
+          "Processing Level": "L2",
+          "Instrument": "Synergy"
+        },
+        {
+          "Product Type": "SY_2_VG1___",
+          "Processing Level": "L2",
+          "Instrument": "Synergy"
+        },
+        {
+          "Product Type": "SY_2_VGP___",
+          "Processing Level": "L2",
+          "Instrument": "Synergy"
+        },
+        {
+          "Product Type": "SY_2_VGK___",
+          "Processing Level": "L2",
+          "Instrument": "Synergy"
+        },
+        {
+          "Product Type": "TM_0_HKM___",
+          "Processing Level": "L0",
+          "Instrument": "Telemetry"
+        },
+        {
+          "Product Type": "TM_0_HKM2__",
+          "Processing Level": "L0",
+          "Instrument": "Telemetry"
+        },
+        {
+          "Product Type": "TM_0_NAT___",
+          "Processing Level": "L0",
+          "Instrument": "Telemetry"
+        }
+      ]
+    },
+    "Sentinel-5p": {
+      "visibleSelectors": [],
+      "filterableSelectors": [],
+      "filters": [
+        {
+          "Product Type": "L0_ENG_A_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_ODB_1_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_ODB_2_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_ODB_3_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_ODB_4_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_ODB_5_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_ODB_6_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_ODB_7_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_ODB_8_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_PDQ___",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+        {
+          "Product Type": "L0_SAT_A_",
+          "Processing Level": "L0",
+          "Instrument": "OPER"
+        },
+
+
+        {
+          "Product Type": "L1B_ENG_DB",
+          "Processing Level": "L1B",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L1B_RA_BD1",
+          "Processing Level": "L1B",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L1B_RA_BD2",
+          "Processing Level": "L1B",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L1B_RA_BD3",
+          "Processing Level": "L1B",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L1B_RA_BD4",
+          "Processing Level": "L1B",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L1B_RA_BD5",
+          "Processing Level": "L1B",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L1B_RA_BD6",
+          "Processing Level": "L1B",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L1B_RA_BD7",
+          "Processing Level": "L1B",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L1B_RA_BD8",
+          "Processing Level": "L1B",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__AER_AI",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__AER_LH",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__CLOUD_",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__CO___",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__FRESCO",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__HCHO_",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__NO2__",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__O3____",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__O3__PR",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__O3_TCL",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L2__SO2__",
+          "Processing Level": "L2",
+          "Instrument": "NRTI"
+        },
+        {
+          "Product Type": "L1B_CA_SIR",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_CA_UVN",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_ENG_DB",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_IR_SIR",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_IR_UVN",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_RA_BD1",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_RA_BD2",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_RA_BD3",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_RA_BD4",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_RA_BD5",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_RA_BD6",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_RA_BD7",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_RA_BD8",
+          "Processing Level": "L1B",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__AER_AI",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__AER_LH",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__CH4___",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__CLOUD_",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__CO___",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__FRESCO",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__HCHO__",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__NO2___",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__NP_BD3",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__NP_BD6",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__NP_BD7",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__O3____",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__O3__PR",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L2__O3_TCL",
+          "Processing Level": "L2",
+          "Instrument": "RPRO"
+        },
+        {
+          "Product Type": "L1B_CA_SIR",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_CA_UVN",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_ENG_DB",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_IR_SIR",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_IR_UVN",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_RA_BD1",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_RA_BD2",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_RA_BD3",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_RA_BD4",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_RA_BD5",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_RA_BD6",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_RA_BD7",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L1B_RA_BD8",
+          "Processing Level": "L1B",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__AER_AI",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__AER_LH",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__CH4___",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__CLOUD_",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__CO___",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__FRESCO",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__HCHO__",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__NO2___",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__NP_BD3",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__NP_BD6",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__NP_BD7",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__O3____",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__O3__PR",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__O3_TCL",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        },
+        {
+          "Product Type": "L2__SO2___",
+          "Processing Level": "L2",
+          "Instrument": "OFFL"
+        }
+      ]
+    }
+  }
+}

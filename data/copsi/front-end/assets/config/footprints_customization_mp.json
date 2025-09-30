@@ -1,0 +1,498 @@
+{
+  "customAttributesList": [
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "SM"
+        },
+        {
+          "name": "timeliness",
+          "value": "Fast-24h"
+        }
+      ],
+      "fillColor": "#00000000",
+      "borderColor": "#000000ff",
+      "hoverColor": "#00000022",
+      "hoverBorderColor": "#666666ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "SM"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-3h"
+        }
+      ],
+      "fillColor": "#40404000",
+      "borderColor": "#404040ff",
+      "hoverColor": "#40404022",
+      "hoverBorderColor": "#909090ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "SM"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-10m"
+        }
+      ],
+      "fillColor": "#80808000",
+      "borderColor": "#808080ff",
+      "hoverColor": "#80808022",
+      "hoverBorderColor": "#c0c0c0ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "IW"
+        },
+        {
+          "name": "timeliness",
+          "value": "Fast-24h"
+        }
+      ],
+      "fillColor": "#ff000000",
+      "borderColor": "#ff0000ff",
+      "hoverColor": "#ff000022",
+      "hoverBorderColor": "#ff6666ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "IW"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-3h"
+        }
+      ],
+      "fillColor": "#bf000000",
+      "borderColor": "#bf0000ff",
+      "hoverColor": "#bf000022",
+      "hoverBorderColor": "#bf6666ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "IW"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-10m"
+        }
+      ],
+      "fillColor": "#7f000000",
+      "borderColor": "#7f0000ff",
+      "hoverColor": "#7f000022",
+      "hoverBorderColor": "#7f6666ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "EW"
+        },
+        {
+          "name": "timeliness",
+          "value": "Fast-24h"
+        }
+      ],
+      "fillColor": "#00ff0000",
+      "borderColor": "#00ff00ff",
+      "hoverColor": "#00ff0022",
+      "hoverBorderColor": "#66ff66ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "EW"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-3h"
+        }
+      ],
+      "fillColor": "#00bf0000",
+      "borderColor": "#00bf00ff",
+      "hoverColor": "#00bf0022",
+      "hoverBorderColor": "#66bf66ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "EW"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-10m"
+        }
+      ],
+      "fillColor": "#007f0000",
+      "borderColor": "#007f00ff",
+      "hoverColor": "#007f0022",
+      "hoverBorderColor": "#667f66ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "WV"
+        },
+        {
+          "name": "timeliness",
+          "value": "Fast-24h"
+        }
+      ],
+      "fillColor": "#eeeeee00",
+      "borderColor": "#eeeeeeff",
+      "hoverColor": "#eeeeee22",
+      "hoverBorderColor": "#ffffffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "RF"
+        },
+        {
+          "name": "timeliness",
+          "value": "Fast-24h"
+        }
+      ],
+      "fillColor": "#00000000",
+      "borderColor": "#000000ff",
+      "hoverColor": "#00000022",
+      "hoverBorderColor": "#666666ff"
+    },
+
+
+
+
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-NOBS"
+        },
+        {
+          "name": "timeliness",
+          "value": "Fast-24h"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "C"
+        }
+      ],
+      "fillColor": "#00ff0000",
+      "borderColor": "#00ff00ff",
+      "hoverColor": "#00ff0022",
+      "hoverBorderColor": "#66ff66ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-NOBS"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-3h"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "C"
+        }
+      ],
+      "fillColor": "#7fff0000",
+      "borderColor": "#7fff00ff",
+      "hoverColor": "#7fff0022",
+      "hoverBorderColor": "#7fff66ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-NOBS"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-10m"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "C"
+        }
+      ],
+      "fillColor": "#ffff0000",
+      "borderColor": "#ffff00ff",
+      "hoverColor": "#ffff0022",
+      "hoverBorderColor": "#ffff66ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-ABSR"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "C"
+        }
+      ],
+      "fillColor": "#eeeeee00",
+      "borderColor": "#eeeeeeff",
+      "hoverColor": "#eeeeee22",
+      "hoverBorderColor": "#ffffffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-VIC"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "C"
+        }
+      ],
+      "fillColor": "#ff00ff00",
+      "borderColor": "#ff00ffff",
+      "hoverColor": "#ff00ff22",
+      "hoverBorderColor": "#ff66ffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-DASC-O"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "C"
+        }
+      ],
+      "fillColor": "#7f7f7f00",
+      "borderColor": "#7f7f7fff",
+      "hoverColor": "#7f7f7f22",
+      "hoverBorderColor": "#ffffffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-DASC-C"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "C"
+        }
+      ],
+      "fillColor": "#00000000",
+      "borderColor": "#000000ff",
+      "hoverColor": "#00000022",
+      "hoverBorderColor": "#666666ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-RAW"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "C"
+        }
+      ],
+      "fillColor": "#0000ff00",
+      "borderColor": "#0000ffff",
+      "hoverColor": "#0000ff22",
+      "hoverBorderColor": "#6666ffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-TST"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "C"
+        }
+      ],
+      "fillColor": "#00ffff00",
+      "borderColor": "#00ffffff",
+      "hoverColor": "#00ffff22",
+      "hoverBorderColor": "#66ffffff"
+    },
+
+
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-NOBS"
+        },
+        {
+          "name": "timeliness",
+          "value": "Fast-24h"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "B"
+        }
+      ],
+      "fillColor": "#00ffff00",
+      "borderColor": "#00ffffff",
+      "hoverColor": "#00ffff22",
+      "hoverBorderColor": "#66ffffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-NOBS"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-3h"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "B"
+        }
+      ],
+      "fillColor": "#7fffff00",
+      "borderColor": "#7fffffff",
+      "hoverColor": "#7fffff22",
+      "hoverBorderColor": "#7fffffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-NOBS"
+        },
+        {
+          "name": "timeliness",
+          "value": "NRT-10m"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "B"
+        }
+      ],
+      "fillColor": "#ffffff00",
+      "borderColor": "#ffffffff",
+      "hoverColor": "#ffffff22",
+      "hoverBorderColor": "#ffffffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-ABSR"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "B"
+        }
+      ],
+      "fillColor": "#eeeeee00",
+      "borderColor": "#eeeeeeff",
+      "hoverColor": "#eeeeee22",
+      "hoverBorderColor": "#ffffffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-VIC"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "B"
+        }
+      ],
+      "fillColor": "#ff00ff00",
+      "borderColor": "#ff00ffff",
+      "hoverColor": "#ff00ff22",
+      "hoverBorderColor": "#ff66ffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-DASC-O"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "B"
+        }
+      ],
+      "fillColor": "#7f7f7f00",
+      "borderColor": "#7f7f7fff",
+      "hoverColor": "#7f7f7f22",
+      "hoverBorderColor": "#ffffffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-DASC-C"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "B"
+        }
+      ],
+      "fillColor": "#00000000",
+      "borderColor": "#000000ff",
+      "hoverColor": "#00000022",
+      "hoverBorderColor": "#666666ff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-RAW"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "B"
+        }
+      ],
+      "fillColor": "#0000ff00",
+      "borderColor": "#0000ffff",
+      "hoverColor": "#0000ff22",
+      "hoverBorderColor": "#6666ffff"
+    },
+    {
+      "attributes": [
+        {
+          "name": "operationalMode",
+          "value": "INS-TST"
+        },
+        {
+          "name": "platformSerialIdentifier",
+          "value": "B"
+        }
+      ],
+      "fillColor": "#00ffff00",
+      "borderColor": "#00ffffff",
+      "hoverColor": "#00ffff22",
+      "hoverBorderColor": "#66ffffff"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "baseUrl": "",
+  "keycloak": {
+      "issuer": "",
+      "editProfileUrl": "<issuer>/account/?referrer=<clientId>#/personal-info",
+      "changePasswordUrl": "<issuer>/account/?referrer=<clientId>#/security/signingin",
+      "clientId": "copsi-evo-client",
+      "responseType": "code",
+      "scope": "openid profile email offline_access",
+      "requireHttps": false,
+      "showDebugInformation": false,
+      "disableAtHashCheck": true,
+      "useSilentRefresh": false
+  }
+}
