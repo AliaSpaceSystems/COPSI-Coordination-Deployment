@@ -32,7 +32,7 @@
     "hideFilterOutputTimeout": 2000,
     "filterOutputIsPinnedByDefault": true,
     "useMultipleAttributesInOption": false,
-    "hidePrivateProductType": true
+    "hidePrivateProductType": false
   },
   "headerSettings": {
     "showUserEditButton": true,
@@ -1270,7 +1270,8 @@
           "value": [
             {"name":"A", "inclusion": "included"},
             {"name":"B", "inclusion": "included"},
-            {"name":"C", "inclusion": "included"}
+            {"name":"C", "inclusion": "included"},
+            {"name":"D", "inclusion": "included"}
           ],
           "selectedValues": []
         },
