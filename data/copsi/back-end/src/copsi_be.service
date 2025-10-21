@@ -1,0 +1,12 @@
+[Unit]
+Description=The COPSI Backend service
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/stefano/copsi_dir/copsi_be/
+Environment="PATH=/usr/bin/:/usr/local/sbin"
+ExecStart=/home/stefano/copsi_dir/copsi_be/startservice.sh
+
+[Install]
+WantedBy=multi-user.target
