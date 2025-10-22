@@ -92,11 +92,9 @@
       "S2C PRIP ATOS",
       "MISSION PLANNING"
     ],
-    "s1cCommissioningVisibleDatasources": [
+    "s1dCommissioningVisibleDatasources": [
       "CDSE",
-      "S1C WERUM",
-      "S1C WERUM REF",
-      "S1C PRIP SERCO",
+      "S1D PRIP SERCO",
       "MISSION PLANNING"
     ]
   },
@@ -1849,8 +1847,8 @@
           "name": "Absolute Orbit",
           "attributeName": "absoluteOrbitNumber",
           "attributeType": "OData.CSC.IntegerAttribute",
-          "minValue": 1.00,
-          "maxValue": 35001.00,
+          "minValue": 0.00,
+          "maxValue": 999999.00,
           "step": 1.0,
           "needsMinMaxValues": false
         },

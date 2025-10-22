@@ -1,0 +1,32 @@
+{
+  "baseUrl": "",
+  "backendUrl_": "http://57.128.82.244:8092",
+  "backendUrl__": "https://copsi-dev.alia-space.com/api/copsi/dev",
+  "backendUrl_dev": "http://57.128.82.244:8093",
+  "backendUrl": "https://copsi.alia-space.com/api/copsi/dev",
+  "keycloak": {
+    "issuer_ALIA_PRIP": "https://keycloak.alia-space.com/auth/realms/PRIP-S2",
+    "issuer_ALIA_EVO": "https://keycloak.alia-space.com/auth/realms/copsi-evo",
+    "issuer_SERCO_PRIP": "https://prip-test.onda-dias.eu/auth/realms/ivv-prip-realm",
+    "issuer_SERCO_GSS": "https://collaborative-dhs.onda-dias.eu/auth/realms/collaborative-dhs",
+    "issuer_OLD": "https://keycloak.alia-space.com/auth/realms/copsi-evo",
+    "issuer": "https://keycloak.alia-space.ovh/realms/copsi-evo",
+
+    "editProfileUrl": "<issuer>/account/?referrer=<clientId>#/personal-info",
+    "changePasswordUrl": "<issuer>/account/?referrer=<clientId>#/security/signingin",
+
+    "clientId_ALIA_PRIP": "prip-api",
+    "clientId_ALIA_EVO": "copsi-evo-client",
+    "clientId_SERCO": "ivv-prip-client",
+    "clientId_SERCO_GSS": "ivv-gss1-client",
+    "clientId": "copsi-evo-client",
+
+    "responseType": "code",
+    "scope": "openid profile email offline_access",
+
+    "requireHttps": false,
+    "showDebugInformation": false,
+    "disableAtHashCheck": true,
+    "useSilentRefresh": false
+  }
+}
