@@ -1,5 +1,5 @@
 #/usr/bin/bash
-read -s -p "Inserisci la password per l'utente PostgreSQL copsi-evo: " PGPASSWORD
+read -s -p "Enter the password for the PostgreSQL user copsi-evo: " PGPASSWORD
 echo
 export PGPASSWORD
 echo "Uninstall existing instance of COPSI BE"
