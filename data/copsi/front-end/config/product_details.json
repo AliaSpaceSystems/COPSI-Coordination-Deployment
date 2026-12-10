@@ -39,7 +39,22 @@
         "id",
         "order",
         "checklistResult",
-        "packetStoreID"
+        "packetStoreID",
+        "startTimeFromAscendingNode",
+        "completionTimeFromAscendingNode",
+        "productConsolidation",
+        "instrumentConfigurationID",
+        "datatakeID",
+        "sliceProductFlag",
+        "totalSlices",
+        "coordinates",
+        "acquisitionStation",
+        "caduSession",
+        "downlinkOrbitNumber",
+        "fosPushingDateNominal",
+        "fosPushingDateBackup",
+        "amalfiDistribution",
+        "amalfiS1Addon"
       ]
     },
     {
@@ -68,6 +83,11 @@
         "processorVersion",
         "id",
         "scenes",
+        "acquisitionStation",
+        "caduSession",
+        "downlinkOrbitNumber",
+        "fosPushingDateNominal",
+        "fosPushingDateBackup",
         "checklistResult"
       ]
     },

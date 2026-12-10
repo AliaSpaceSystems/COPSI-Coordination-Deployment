@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.1.0",
   "centreInfo": {
       "name": "",
       "image": "",
@@ -43,8 +43,8 @@
     "initialViewState": {
         "longitude": 2.27,
         "latitude": 38.86,
-        "zoom": 1.7,
-        "minZoom": 1.2,
+        "zoom": 3.0,
+        "minZoom": 2.0,
         "maxZoom": 10
     },
     "projection": "globe"
@@ -126,6 +126,13 @@
   ],
   "datasourcesColorList": [
     {
+      "datasource": "AMALFI CATALOGUE",
+      "fillColor": "#00906044",
+      "borderColor": "#009060ff",
+      "hoverColor": "#00f0d0aa",
+      "hoverBorderColor": "#00f0d0ff"
+    },
+    {
       "datasource": "CDSE",
       "fillColor": "#40000044",
       "borderColor": "#400000ff",
@@ -133,7 +140,7 @@
       "hoverBorderColor": "#ff0000ff"
     },
     {
-      "datasource": "EUP CATALOG",
+      "datasource": "EUP CATALOGUE",
       "fillColor": "#00006044",
       "borderColor": "#000060ff",
       "hoverColor": "#0000ffaa",
@@ -289,6 +296,23 @@
           "name": "timeliness",
           "color": "#C47AC0",
           "title": "Timeliness"
+        },
+
+
+        {
+          "name": "@status",
+          "color": "#008822",
+          "title": "Status"
+        },
+        {
+          "name": "@processingStatus",
+          "color": "#0066DD",
+          "title": "Processing Status"
+        },
+        {
+          "name": "@priority",
+          "color": "#AA6633",
+          "title": "Priority"
         }
       ],
       "filters": [
@@ -318,15 +342,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "EW_ETA__AX_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "EW_GRDM_1A",
-                "inclusion": "included"
-            },
-            {
-                "name": "EW_GRDM_1A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -334,15 +350,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "EW_GRDM_1S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "EW_OCN__2A",
-                "inclusion": "included"
-            },
-            {
-                "name": "EW_OCN__2A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -350,15 +358,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "EW_OCN__2S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "EW_RAW__0A",
-                "inclusion": "included"
-            },
-            {
-                "name": "EW_RAW__0A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -366,15 +366,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "EW_RAW__0C_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "EW_RAW__0N",
-                "inclusion": "included"
-            },
-            {
-                "name": "EW_RAW__0N_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -382,15 +374,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "EW_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "EW_SLC__1A",
-                "inclusion": "included"
-            },
-            {
-                "name": "EW_SLC__1A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -398,15 +382,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "EW_SLC__1S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "GP_RAW__0_",
-                "inclusion": "included"
-            },
-            {
-                "name": "GP_RAW__0__PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -414,15 +390,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "HK_RAW__0__PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "IW_ETA__AX",
-                "inclusion": "included"
-            },
-            {
-                "name": "IW_ETA__AX_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -430,15 +398,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "IW_GRDH_1A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "IW_GRDH_1S",
-                "inclusion": "included"
-            },
-            {
-                "name": "IW_GRDH_1S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -446,15 +406,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "IW_OCN__2A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "IW_OCN__2S",
-                "inclusion": "included"
-            },
-            {
-                "name": "IW_OCN__2S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -462,15 +414,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "IW_RAW__0A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "IW_RAW__0C",
-                "inclusion": "included"
-            },
-            {
-                "name": "IW_RAW__0C_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -478,15 +422,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "IW_RAW__0N_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "IW_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "IW_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -494,15 +430,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "IW_SLC__1A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "IW_SLC__1S",
-                "inclusion": "included"
-            },
-            {
-                "name": "IW_SLC__1S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -510,15 +438,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "RF_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S1_ETA__AX",
-                "inclusion": "included"
-            },
-            {
-                "name": "S1_ETA__AX_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -526,15 +446,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S1_GRDH_1A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S1_GRDH_1S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S1_GRDH_1S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -542,15 +454,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S1_OCN__2A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S1_OCN__2S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S1_OCN__2S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -558,15 +462,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S1_RAW__0A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S1_RAW__0C",
-                "inclusion": "included"
-            },
-            {
-                "name": "S1_RAW__0C_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -574,15 +470,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S1_RAW__0N_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S1_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S1_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -590,15 +478,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S1_SLC__1A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S1_SLC__1S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S1_SLC__1S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -606,15 +486,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S2_ETA__AX_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S2_GRDH_1A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S2_GRDH_1A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -622,15 +494,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S2_GRDH_1S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S2_OCN__2A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S2_OCN__2A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -638,15 +502,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S2_OCN__2S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S2_RAW__0A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S2_RAW__0A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -654,15 +510,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S2_RAW__0C_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S2_RAW__0N",
-                "inclusion": "included"
-            },
-            {
-                "name": "S2_RAW__0N_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -670,15 +518,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S2_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S2_SLC__1A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S2_SLC__1A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -686,15 +526,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S2_SLC__1S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S3_ETA__AX",
-                "inclusion": "included"
-            },
-            {
-                "name": "S3_ETA__AX_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -702,15 +534,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S3_GRDH_1A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S3_GRDH_1S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S3_GRDH_1S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -718,15 +542,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S3_OCN__2A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S3_OCN__2S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S3_OCN__2S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -734,15 +550,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S3_RAW__0A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S3_RAW__0C",
-                "inclusion": "included"
-            },
-            {
-                "name": "S3_RAW__0C_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -750,15 +558,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S3_RAW__0N_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S3_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S3_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -766,15 +566,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S3_SLC__1A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S3_SLC__1S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S3_SLC__1S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -782,15 +574,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S4_ETA__AX_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S4_GRDH_1A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S4_GRDH_1A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -798,15 +582,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S4_GRDH_1S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S4_OCN__2A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S4_OCN__2A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -814,15 +590,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S4_OCN__2S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S4_RAW__0A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S4_RAW__0A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -830,15 +598,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S4_RAW__0C_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S4_RAW__0N",
-                "inclusion": "included"
-            },
-            {
-                "name": "S4_RAW__0N_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -846,15 +606,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S4_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S4_SLC__1A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S4_SLC__1A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -862,15 +614,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S4_SLC__1S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S5_ETA__AX",
-                "inclusion": "included"
-            },
-            {
-                "name": "S5_ETA__AX_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -878,15 +622,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S5_GRDH_1A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S5_GRDH_1S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S5_GRDH_1S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -894,15 +630,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S5_OCN__2A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S5_OCN__2S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S5_OCN__2S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -910,15 +638,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S5_RAW__0A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S5_RAW__0C",
-                "inclusion": "included"
-            },
-            {
-                "name": "S5_RAW__0C_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -926,15 +646,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S5_RAW__0N_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S5_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S5_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -942,15 +654,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S5_SLC__1A_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S5_SLC__1S",
-                "inclusion": "included"
-            },
-            {
-                "name": "S5_SLC__1S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -958,15 +662,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S6_ETA__AX_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S6_GRDH_1A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S6_GRDH_1A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -974,15 +670,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S6_GRDH_1S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S6_OCN__2A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S6_OCN__2A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -990,15 +678,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S6_OCN__2S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S6_RAW__0A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S6_RAW__0A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1006,15 +686,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S6_RAW__0C_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S6_RAW__0N",
-                "inclusion": "included"
-            },
-            {
-                "name": "S6_RAW__0N_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1022,15 +694,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S6_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "S6_SLC__1A",
-                "inclusion": "included"
-            },
-            {
-                "name": "S6_SLC__1A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1038,15 +702,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "S6_SLC__1S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "WV_OCN_2A",
-                "inclusion": "included"
-            },
-            {
-                "name": "WV_OCN_2A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1054,15 +710,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "WV_OCN_2S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "WV_RAW__0A",
-                "inclusion": "included"
-            },
-            {
-                "name": "WV_RAW__0A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1070,15 +718,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "WV_RAW__0C_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "WV_RAW__0N",
-                "inclusion": "included"
-            },
-            {
-                "name": "WV_RAW__0N_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1086,15 +726,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "WV_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "WV_SLC__1A",
-                "inclusion": "included"
-            },
-            {
-                "name": "WV_SLC__1A_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1102,15 +734,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "WV_SLC__1S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "Z1_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "Z1_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1118,15 +742,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "Z2_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "Z3_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "Z3_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1134,15 +750,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "Z4_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "Z5_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "Z5_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1150,15 +758,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "Z6_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "ZE_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "ZE_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1166,15 +766,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "ZI_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "ZW_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "ZW_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1182,15 +774,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "EN_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "N1_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "N1_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1198,15 +782,7 @@
                 "inclusion": "included"
             },
             {
-                "name": "N2_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "N3_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "N3_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
             {
@@ -1214,23 +790,11 @@
                 "inclusion": "included"
             },
             {
-                "name": "N4_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "N5_RAW__0S",
                 "inclusion": "included"
             },
             {
-                "name": "N5_RAW__0S_PRIVATE",
-                "inclusion": "included"
-            },
-            {
                 "name": "N6_RAW__0S",
-                "inclusion": "included"
-            },
-            {
-                "name": "N6_RAW__0S_PRIVATE",
                 "inclusion": "included"
             },
 
@@ -1308,14 +872,8 @@
           "value": [
             {"name": "HH", "inclusion": "included"},
             {"name": "VV", "inclusion": "included"},
-            {"name": "VV&VH", "inclusion": "included"},
-            {"name": "VH&VV", "inclusion": "included"},
             {"name": "HH&HV", "inclusion": "included"},
-            {"name": "HV&HH", "inclusion": "included"},
-            {"name": "VV&HV", "inclusion": "included"},
-            {"name": "HV&VV", "inclusion": "included"},
-            {"name": "HH&VH", "inclusion": "included"},
-            {"name": "VH&HH", "inclusion": "included"}
+            {"name": "VV&VH", "inclusion": "included"}
           ],
           "selectedValues": []
         },
@@ -1431,19 +989,13 @@
             {"name": "AUX_SADATA", "inclusion": "included"},
             {"name": "S2MSI0", "inclusion": "included"},
             {"name": "MSI_L0__DS", "inclusion": "included"},
-            {"name": "MSI_L0__DS_PRIVATE1", "inclusion": "included"},
             {"name": "MSI_L0__GR", "inclusion": "included"},
-            {"name": "MSI_L0__GR_PRIVATE1", "inclusion": "included"},
             {"name": "S2MSI1A", "inclusion": "included"},
             {"name": "MSI_L1A_DS", "inclusion": "included"},
-            {"name": "MSI_L1A_DS_PRIVATE1", "inclusion": "included"},
             {"name": "MSI_L1A_GR", "inclusion": "included"},
-            {"name": "MSI_L1A_GR_PRIVATE1", "inclusion": "included"},
             {"name": "S2MSI1B", "inclusion": "included"},
             {"name": "MSI_L1B_DS", "inclusion": "included"},
-            {"name": "MSI_L1B_DS_PRIVATE1", "inclusion": "included"},
             {"name": "MSI_L1B_GR", "inclusion": "included"},
-            {"name": "MSI_L1B_GR_PRIVATE1", "inclusion": "included"},
             {"name": "S2MSI1C", "inclusion": "included"},
             {"name": "MSI_L1C_DS", "inclusion": "included"},
             {"name": "MSI_L1C_TC", "inclusion": "included"},
@@ -1452,9 +1004,7 @@
             {"name": "MSI_L2A_DS", "inclusion": "included"},
             {"name": "MSI_L2A_TC", "inclusion": "included"},
             {"name": "MSI_L2A_TL", "inclusion": "included"},
-            {"name": "PRD_HKTM__", "inclusion": "included"},
-            {"name": "S2MSI1C_PRIVATE1", "inclusion": "included"},
-            {"name": "S2MSI2A_PRIVATE1", "inclusion": "included"}
+            {"name": "PRD_HKTM__", "inclusion": "included"}
           ],
           "selectedValues": []
         },

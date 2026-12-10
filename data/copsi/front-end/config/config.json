@@ -1,5 +1,5 @@
 {
-  "baseUrl": "/copsi-fe/",
+  "baseUrl": "/",
   "backendUrl": "",
   "keycloak": {
       "issuer": "",
