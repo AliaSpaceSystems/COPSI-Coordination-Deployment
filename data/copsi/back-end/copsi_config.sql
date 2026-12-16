@@ -2,10 +2,8 @@
 -- PostgreSQL database dump
 --
 
-\restrict vX9McwSXZVXPaFFr6OqM0a3Z7AYJdicBMIpmOy9EVJF2oBKIbOyP4RThLorMsDb
-
--- Dumped from database version 16.10 (Ubuntu 16.10-0ubuntu0.24.04.1)
--- Dumped by pg_dump version 16.10 (Ubuntu 16.10-0ubuntu0.24.04.1)
+-- Dumped from database version 16.8 (Ubuntu 16.8-0ubuntu0.24.04.1)
+-- Dumped by pg_dump version 16.8 (Ubuntu 16.8-0ubuntu0.24.04.1)
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -872,8 +870,6 @@ S1C WERUM	{"hostname": "prip.s1c.werum.copernicus.eu", "protocol": "https", "tcp
 S3B TPZ OPE	{"hostname": "s3b.tpz.copernicus.eu", "protocol": "https", "tcp_port": "443", "search_day_range": -1}	S3B TPZ OPE	S3B PRIP TPZ	f
 AUXIP	{"hostname": "auxip.copernicus.eu", "protocol": "https", "tcp_port": "443", "search_day_range": -1}	AUXIP	AUXIP	f
 REPRO	{"hostname": "s3-ol2repro-prip.copernicus.eu", "protocol": "https", "tcp_port": "9443", "search_day_range": -1}	REPRO	S3 OL2 REPRO PRIP	f
-S1D PRIP SERCO	{"hostname": "s1d.prip.copernicus.eu", "protocol": "https", "tcp_port": "443", "search_day_range": -1}	S1D PRIP SERCO	S1D PRIP SERCO	f
-GSS	{"hostname": "dhs-test.onda-dias.eu", "protocol": "https", "tcp_port": "443", "search_day_range": -1}	GSS	GSS	f
 \.
 
 
@@ -912,11 +908,6 @@ AUXIP	SENTINEL-1
 AUXIP	SENTINEL-2
 AUXIP	SENTINEL-3
 REPRO	SENTINEL-3
-S1D PRIP SERCO	SENTINEL-1
-GSS	SENTINEL-1
-GSS	SENTINEL-2
-GSS	SENTINEL-3
-GSS	SENTINEL-5P
 \.
 
 
@@ -959,10 +950,8 @@ S3B OPE	{"name": "S3B OPE", "password": "S3B_PASSWORD", "username": "S3B_USERNAM
 CLOUDFERRO	{"name": "CLOUDFERRO", "password": "CLOUDFERRO_PASSWORD", "username": "CLOUDFERRO_USERNAME", "client_id": "CLOUDFERRO_CLIENT_ID", "end_point": "https://auth.lta.cloudferro.com/auth/realms/lta/protocol/openid-connect/token"}	\N	\N	\N	\N
 S2C OPE	{"name": "S2C OPE", "password": "S2C_PASSWORD", "username": "S2C_USERNAME", "client_id": "S2C_CLIENT_ID", "end_point": "https://prip.s2c.atos.copernicus.eu/token", "client_secret": "S2C_CLIENT_SECRET"}	\N	\N	\N	\N
 S3B TPZ OPE	{"name": "S3B TPZ OPE", "password": "S3B_TELESPAZIO_PASSWORD", "username": "S3B_TELESPAZIO_USERNAME", "client_id": "S3B_TELESPAZIO_CLIENT_ID", "end_point": "https://s3b.tpz.copernicus.eu/auth/realms/s3realm/protocol/openid-connect/token", "client_secret": "S3B_TELESPAZIO_CLIENT_SECRET"}	\N	\N	\N	\N
-AUXIP	{"name": "AUXIP", "password": "AUXIP_PASSWORD", "username": "AUXIP_USERNAME", "client_id": "AUXIP_CLIENT_ID", "end_point": "https://auxip.copernicus.eu/getAuthToken/", "client_secret": "AIXIP_CLIENT_SECRET"}	\N	\N	0	0
+AUXIP	{"name": "AUXIP", "password": "AUXIP_PASSWORD", "username": "AUXIP_USERNAME", "client_id": "AUXIP_CLIENT_ID", "end_point": "https://auxip.copernicus.eu/getAuthToken/", "client_secret": "dMYEpubfETguRJDM0ggibnUtpjmE4lQr"}	\N	\N	0	0
 REPRO	{"name": "REPRO", "password": "REPRO_PASSWORD", "username": "REPRO_USERNAME"}	\N	\N	0	0
-S1D PRIP SERCO	{"name": "S1D PRIP SERCO", "password": "S1D_SERCO_PASSWORD", "username": "S1D_SERCO_USERNAME", "client_id": "S1D_SERCO_CLINET_ID", "end_point": "https://s1d.prip.copernicus.eu/auth/realms/prip_s1d/protocol/openid-connect/token"}	\N	\N	\N	\N
-GSS	{"name": "GSS", "password": "GSS_PASSWORD", "username": "GSS_USERNAME", "client_id": "GSS_CLIENT_ID", "end_point": "https://collaborative-dhs.onda-dias.eu/auth/realms/collaborative-dhs/protocol/openid-connect/token"}	\N	\N	\N	\N
 \.
 
 
@@ -1321,6 +1310,4 @@ ALTER TABLE ONLY public.response
 --
 -- PostgreSQL database dump complete
 --
-
-\unrestrict vX9McwSXZVXPaFFr6OqM0a3Z7AYJdicBMIpmOy9EVJF2oBKIbOyP4RThLorMsDb
 
